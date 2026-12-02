@@ -14,7 +14,7 @@
 #define DEFAULT_HOSTNAME STR(Module_Name) ///< Default mDNS and MQTT device hostname
 
 /** Timeout (ms) to search for the saved Wi-Fi SSID before opening the SoftAP portal. */
-static constexpr unsigned long WIFI_SEARCH_TIMEOUT_MS = 120000UL;
+static constexpr unsigned long WIFI_SEARCH_TIMEOUT_MS = 60000UL;
 /** Interval (ms) between STA reconnect attempts while searching for the saved SSID. */
 static constexpr unsigned long WIFI_RETRY_INTERVAL_MS = 10000UL;
 /** Timeout (seconds) for the SoftAP configuration portal before retrying the saved SSID. */
